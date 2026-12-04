@@ -38,8 +38,8 @@ import (
 	"golang.org/x/sync/errgroup"
 	"golang.org/x/sync/semaphore"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/internal"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/internal"
 )
 
 func init() {

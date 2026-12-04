@@ -17,7 +17,7 @@ import (
 	"github.com/hanzoai/ltx"
 	"github.com/luxfi/age"
 
-	"github.com/hanzoai/replicate/internal"
+	"hanzo.ai/replicate/internal"
 )
 
 // Default replica settings.

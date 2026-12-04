@@ -23,15 +23,15 @@ import (
 	// The engine, not the hanzoai/sqlite facade: isBusyError matches concrete
 	// SQLITE_BUSY/LOCKED codes, which the facade does not re-export.
 	// Package name is csqlite, so the alias keeps the call sites reading sqlite3.X.
-	sqlite3 "github.com/hanzoai/csqlite"
+	sqlite3 "hanzo.ai/csqlite"
 	"github.com/psanford/sqlite3vfs"
 	"github.com/stretchr/testify/require"
 
 	"github.com/hanzoai/ltx"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
-	"github.com/hanzoai/replicate/internal/testingutil"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
+	"hanzo.ai/replicate/internal/testingutil"
 )
 
 func TestVFS_Simple(t *testing.T) {

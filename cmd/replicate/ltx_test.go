@@ -5,7 +5,7 @@ import (
 
 	"github.com/hanzoai/ltx"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 func TestTXIDVarParsing(t *testing.T) {

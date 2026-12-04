@@ -3,12 +3,12 @@ package replicate_test
 import (
 	"testing"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
-	"github.com/hanzoai/replicate/nats"
-	"github.com/hanzoai/replicate/s3"
-	"github.com/hanzoai/replicate/sftp"
-	"github.com/hanzoai/replicate/webdav"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
+	"hanzo.ai/replicate/nats"
+	"hanzo.ai/replicate/s3"
+	"hanzo.ai/replicate/sftp"
+	"hanzo.ai/replicate/webdav"
 )
 
 func TestNewReplicaClientFromURL(t *testing.T) {

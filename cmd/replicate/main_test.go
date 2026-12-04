@@ -14,11 +14,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/replicate"
-	main "github.com/hanzoai/replicate/cmd/replicate"
-	"github.com/hanzoai/replicate/file"
-	"github.com/hanzoai/replicate/s3"
-	"github.com/hanzoai/replicate/sftp"
+	"hanzo.ai/replicate"
+	main "hanzo.ai/replicate/cmd/replicate"
+	"hanzo.ai/replicate/file"
+	"hanzo.ai/replicate/s3"
+	"hanzo.ai/replicate/sftp"
 )
 
 func TestOpenConfigFile(t *testing.T) {

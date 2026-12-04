@@ -9,7 +9,7 @@ import (
 
 	"github.com/dustin/go-humanize"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 // StatusCommand is a command for displaying replication status.

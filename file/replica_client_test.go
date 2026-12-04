@@ -15,9 +15,9 @@ import (
 	"github.com/hanzoai/ltx"
 	"github.com/hanzoai/lz4/v4"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 
-	"github.com/hanzoai/replicate/file"
+	"hanzo.ai/replicate/file"
 )
 
 func TestReplicaClient_Path(t *testing.T) {

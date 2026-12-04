@@ -18,8 +18,8 @@ import (
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nats.go/jetstream"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/internal"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/internal"
 )
 
 func init() {

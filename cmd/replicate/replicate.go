@@ -16,12 +16,12 @@ import (
 	metric "github.com/luxfi/metric"
 	"github.com/mattn/go-shellwords"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
-	"github.com/hanzoai/replicate/internal"
-	"github.com/hanzoai/replicate/nats"
-	"github.com/hanzoai/replicate/s3"
-	"github.com/hanzoai/replicate/sftp"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
+	"hanzo.ai/replicate/internal"
+	"hanzo.ai/replicate/nats"
+	"hanzo.ai/replicate/s3"
+	"hanzo.ai/replicate/sftp"
 )
 
 // ReplicateCommand represents a command that continuously replicates SQLite databases.

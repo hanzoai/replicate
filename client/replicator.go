@@ -1,6 +1,6 @@
 // Package client — canonical client interface for Hanzo Replicate.
 //
-//	import repl "github.com/hanzoai/replicate/client"
+//	import repl "hanzo.ai/replicate/client"
 //	var r repl.Replicator = hanzoreplicate.New(cfg)
 
 package client

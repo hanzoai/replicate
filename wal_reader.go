@@ -9,7 +9,7 @@ import (
 	"io/fs"
 	"log/slog"
 
-	"github.com/hanzoai/replicate/internal"
+	"hanzo.ai/replicate/internal"
 )
 
 // WALReader wraps an io.Reader and parses SQLite WAL frames.

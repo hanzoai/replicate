@@ -11,7 +11,7 @@ import (
 	"os"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 type PopulateCommand struct {

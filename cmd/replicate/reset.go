@@ -7,7 +7,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 // ResetCommand is a command for resetting local Replicate state for a database.

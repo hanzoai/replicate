@@ -1,4 +1,4 @@
-module github.com/hanzoai/replicate
+module hanzo.ai/replicate
 
 go 1.27.1
 
@@ -11,52 +11,32 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.97.3
 	github.com/aws/smithy-go v1.24.2
 	github.com/dustin/go-humanize v1.0.1
+	github.com/fsnotify/fsnotify v1.7.0
+	github.com/hanzoai/go-sdk/v8 v8.5.158
 	github.com/hanzoai/ltx v0.5.1
+	github.com/hanzoai/lz4/v4 v4.1.22
 	github.com/hashicorp/golang-lru/v2 v2.0.7
+	github.com/lmittmann/tint v1.1.3
+	github.com/luxfi/age v1.6.0 // fail-closed encryption; forced up from v1.4.0 (its tag was re-published upstream, so main's go.sum hash no longer verifies) to the blessed v1.6.0 — encrypt/decrypt/restore round-trip verified by the e2e test
+	github.com/luxfi/metric v1.8.1
+	github.com/luxfi/zap v1.2.6
 	github.com/mark3labs/mcp-go v0.32.0
+	github.com/markusmobius/go-dateparser v1.2.4
+	github.com/mattn/go-isatty v0.0.22
 	github.com/mattn/go-shellwords v1.0.12
 	github.com/nats-io/nats.go v1.44.0
 	github.com/pkg/sftp v1.13.6
 	github.com/psanford/sqlite3vfs v0.0.0-20251127171934-4e34e03a991a // direct
+	github.com/stretchr/testify v1.11.1
 	github.com/studio-b12/gowebdav v0.11.0
+	github.com/zeebo/blake3 v0.2.4
 	golang.org/x/crypto v0.54.0
+	golang.org/x/crypto/x509roots/fallback v0.0.0-20260209214922-2f26647a795e
+	golang.org/x/sync v0.22.0
 	golang.org/x/sys v0.47.0
 	gopkg.in/yaml.v2 v2.4.0
-	modernc.org/sqlite v1.51.0
-)
-
-require (
-	github.com/fsnotify/fsnotify v1.7.0
-	github.com/ncruces/go-strftime v1.0.0 // indirect
-	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
-	golang.org/x/sync v0.22.0
-	modernc.org/libc v1.72.3 // indirect
-	modernc.org/mathutil v1.7.1 // indirect
-	modernc.org/memory v1.11.0 // indirect
-)
-
-require (
-	github.com/hanzoai/sqlite v0.5.2
-	github.com/markusmobius/go-dateparser v1.2.4
-)
-
-require (
-	github.com/hanzoai/lz4/v4 v4.1.22
-	github.com/lmittmann/tint v1.1.3
-	github.com/luxfi/age v1.6.0 // fail-closed encryption; forced up from v1.4.0 (its tag was re-published upstream, so main's go.sum hash no longer verifies) to the blessed v1.6.0 — encrypt/decrypt/restore round-trip verified by the e2e test
-	github.com/luxfi/zap v1.2.6
-	github.com/mattn/go-isatty v0.0.22
-	github.com/stretchr/testify v1.11.1
-	github.com/zeebo/blake3 v0.2.4
-	golang.org/x/crypto/x509roots/fallback v0.0.0-20260209214922-2f26647a795e
-)
-
-require (
-	github.com/gorilla/rpc v1.2.1 // indirect
-	github.com/hanzoai/csqlite v0.1.2 // indirect
-	github.com/hanzoai/go-sdk/v8 v8.5.158 // indirect
-	github.com/hanzoai/sqlcipher v0.1.1 // indirect
-	gopkg.in/validator.v2 v2.0.1 // indirect
+	hanzo.ai/csqlite v0.1.4
+	hanzo.ai/sqlite v0.5.12
 )
 
 require (
@@ -81,6 +61,7 @@ require (
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/fatih/color v1.13.0 // indirect
 	github.com/google/uuid v1.6.1-0.20241114170450-2d3c2a9cc518 // indirect
+	github.com/gorilla/rpc v1.2.1 // indirect
 	github.com/grandcat/zeroconf v1.0.0 // indirect
 	github.com/hablullah/go-hijri v1.0.2 // indirect
 	github.com/hablullah/go-juliandays v1.0.0 // indirect
@@ -91,13 +72,14 @@ require (
 	github.com/luxfi/accel v1.2.4 // indirect
 	github.com/luxfi/crypto v1.20.2 // indirect
 	github.com/luxfi/mdns v0.1.1 // indirect
-	github.com/luxfi/metric v1.8.1
 	github.com/magefile/mage v1.14.0 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	github.com/nats-io/nkeys v0.4.11 // indirect
 	github.com/nats-io/nuid v1.0.1 // indirect
+	github.com/ncruces/go-strftime v1.0.0 // indirect
 	github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 // indirect
+	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/spf13/cast v1.7.1 // indirect
 	github.com/tetratelabs/wazero v1.2.1 // indirect
 	github.com/wasilibs/go-re2 v1.3.0 // indirect
@@ -108,4 +90,9 @@ require (
 	golang.org/x/tools v0.47.0 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
+	hanzo.ai/sqlcipher v0.1.2 // indirect
+	modernc.org/libc v1.72.3 // indirect
+	modernc.org/mathutil v1.7.1 // indirect
+	modernc.org/memory v1.11.0 // indirect
+	modernc.org/sqlite v1.51.0 // indirect
 )

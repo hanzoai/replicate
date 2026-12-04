@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 func TestUpgrade_V3ToV5(t *testing.T) {

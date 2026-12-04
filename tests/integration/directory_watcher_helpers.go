@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 // DirWatchTestDB extends TestDB with directory-specific functionality

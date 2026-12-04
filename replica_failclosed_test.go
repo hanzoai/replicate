@@ -11,8 +11,8 @@ import (
 	"github.com/hanzoai/ltx"
 	"github.com/luxfi/age"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/mock"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/mock"
 )
 
 // ageIntro is the fixed header every age v1 ciphertext begins with. A plaintext

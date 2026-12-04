@@ -16,9 +16,9 @@ import (
 	"time"
 
 	"github.com/hanzoai/ltx"
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 
-	"github.com/hanzoai/replicate/internal"
+	"hanzo.ai/replicate/internal"
 )
 
 // testReplicaClient is a minimal mock for testing that doesn't cause import cycles.

@@ -13,7 +13,7 @@ import (
 	"strings"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 type ValidateCommand struct {

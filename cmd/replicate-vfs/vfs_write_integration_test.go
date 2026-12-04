@@ -19,9 +19,9 @@ import (
 	"github.com/psanford/sqlite3vfs"
 	"github.com/stretchr/testify/require"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
-	"github.com/hanzoai/replicate/internal/testingutil"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
+	"hanzo.ai/replicate/internal/testingutil"
 )
 
 // =============================================================================

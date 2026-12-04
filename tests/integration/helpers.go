@@ -17,9 +17,9 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 type TestDB struct {

@@ -16,10 +16,10 @@ import (
 	"github.com/hanzoai/ltx"
 	"github.com/hanzoai/lz4/v4"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
-	"github.com/hanzoai/replicate/internal/testingutil"
-	"github.com/hanzoai/replicate/mock"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
+	"hanzo.ai/replicate/internal/testingutil"
+	"hanzo.ai/replicate/mock"
 )
 
 func TestReplica_Sync(t *testing.T) {

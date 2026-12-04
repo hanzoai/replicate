@@ -18,8 +18,8 @@ import (
 
 	_ "modernc.org/sqlite"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
 )
 
 func main() {

@@ -9,8 +9,8 @@ import (
 	"github.com/hanzoai/ltx"
 	"github.com/luxfi/age"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/mock"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/mock"
 )
 
 // TestReplicaEncryptDecryptRoundTrip writes data through the Replica's encrypt

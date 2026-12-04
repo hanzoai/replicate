@@ -12,7 +12,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 // StartCommand represents the command to start replication for a database.

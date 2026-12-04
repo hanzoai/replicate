@@ -29,8 +29,8 @@ import (
 
 	_ "modernc.org/sqlite"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/s3"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/s3"
 )
 
 const dbPath = "./myapp.db"

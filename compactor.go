@@ -12,7 +12,7 @@ import (
 	"github.com/luxfi/age"
 	metric "github.com/luxfi/metric"
 
-	"github.com/hanzoai/replicate/internal"
+	"hanzo.ai/replicate/internal"
 )
 
 // Compactor handles compaction and retention for LTX files.

@@ -17,9 +17,9 @@ import (
 	"github.com/hanzoai/ltx"
 	"golang.org/x/crypto/ssh"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/internal/testingutil"
-	"github.com/hanzoai/replicate/s3"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/internal/testingutil"
+	"hanzo.ai/replicate/s3"
 )
 
 // createLTXData creates a minimal valid LTX file with a header for testing.

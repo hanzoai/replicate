@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 // ListCommand represents the command to list all managed databases.

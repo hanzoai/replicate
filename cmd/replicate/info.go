@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 // InfoCommand represents the command to show daemon information.

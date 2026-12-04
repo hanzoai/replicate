@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 func TestOvernightFile(t *testing.T) {

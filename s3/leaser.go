@@ -15,7 +15,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/s3/types"
 	"github.com/aws/smithy-go"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 const (

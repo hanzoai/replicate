@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	main "github.com/hanzoai/replicate/cmd/replicate"
+	main "hanzo.ai/replicate/cmd/replicate"
 )
 
 func TestReplicateCommand_ParseFlags_OnceFlags(t *testing.T) {

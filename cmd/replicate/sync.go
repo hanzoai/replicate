@@ -11,7 +11,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 // SyncCommand represents the command to force an immediate sync for a database.

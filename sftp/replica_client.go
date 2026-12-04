@@ -17,8 +17,8 @@ import (
 	"github.com/pkg/sftp"
 	"golang.org/x/crypto/ssh"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/internal"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/internal"
 )
 
 func init() {
