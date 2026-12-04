@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 // TestOvernightS3Soak runs an 8-hour overnight soak test against real AWS S3.

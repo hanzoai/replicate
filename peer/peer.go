@@ -40,7 +40,7 @@ import (
 	"github.com/hanzoai/ltx"
 	"github.com/luxfi/zap"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 // Opcode constants — the canonical 0xA020..0xA023 quadruple for the

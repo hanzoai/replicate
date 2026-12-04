@@ -12,7 +12,7 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 const (

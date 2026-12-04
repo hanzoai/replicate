@@ -15,8 +15,8 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
 )
 
 // TestIdleCPUProfile starts N databases with file-based replicas and no writes,

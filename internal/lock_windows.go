@@ -5,7 +5,7 @@ package internal
 import (
 	"os"
 
-	"github.com/hanzoai/replicate/dblock"
+	"hanzo.ai/replicate/dblock"
 )
 
 // LockFileExclusive forwards to dblock.LockExclusive so the replica

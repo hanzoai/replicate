@@ -12,7 +12,7 @@ import (
 
 	"github.com/fsnotify/fsnotify"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 const debounceInterval = 250 * time.Millisecond

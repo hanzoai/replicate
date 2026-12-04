@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	replicate "github.com/hanzoai/replicate"
+	replicate "hanzo.ai/replicate"
 )
 
 func TestRestoreCommand_FollowIntervalFlag(t *testing.T) {

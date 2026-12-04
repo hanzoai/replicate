@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	main "github.com/hanzoai/replicate/cmd/replicate"
+	main "hanzo.ai/replicate/cmd/replicate"
 )
 
 func TestStatusCommand_Run(t *testing.T) {

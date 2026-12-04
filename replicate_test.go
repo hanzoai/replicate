@@ -10,9 +10,9 @@ import (
 	"testing"
 
 	"github.com/hanzoai/ltx"
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 func TestChecksum(t *testing.T) {

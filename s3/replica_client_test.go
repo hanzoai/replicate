@@ -25,7 +25,7 @@ import (
 	smithyhttp "github.com/aws/smithy-go/transport/http"
 	"github.com/hanzoai/ltx"
 
-	replicate "github.com/hanzoai/replicate"
+	replicate "hanzo.ai/replicate"
 )
 
 // mockAPIError implements smithy.APIError for testing

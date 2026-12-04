@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/internal/testingutil"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/internal/testingutil"
 )
 
 func TestHeartbeatClient_Ping(t *testing.T) {

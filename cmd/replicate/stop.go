@@ -11,7 +11,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 // StopCommand represents the command to stop replication for a database.

@@ -11,7 +11,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 func TestWALReader(t *testing.T) {

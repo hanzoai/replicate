@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 
-	"github.com/hanzoai/replicate/file"
-	"github.com/hanzoai/replicate/internal/testingutil"
+	"hanzo.ai/replicate/file"
+	"hanzo.ai/replicate/internal/testingutil"
 )
 
 // TestVFS_LongRunningSoak exercises the VFS under sustained read/write load.

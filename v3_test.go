@@ -3,7 +3,7 @@ package replicate_test
 import (
 	"testing"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 func TestPosV3_IsZero(t *testing.T) {

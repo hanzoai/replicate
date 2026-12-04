@@ -14,9 +14,9 @@ import (
 
 	"github.com/hanzoai/ltx"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
-	"github.com/hanzoai/replicate/internal/testingutil"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
+	"hanzo.ai/replicate/internal/testingutil"
 )
 
 func TestVFS_ChaosEngineering(t *testing.T) {

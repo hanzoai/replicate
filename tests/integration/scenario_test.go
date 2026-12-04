@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 func TestFreshStart(t *testing.T) {

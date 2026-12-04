@@ -23,14 +23,14 @@ import (
 
 	"github.com/psanford/sqlite3vfs"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 
 	// Import all replica backends to register their URL factories.
-	_ "github.com/hanzoai/replicate/file"
-	_ "github.com/hanzoai/replicate/nats"
-	_ "github.com/hanzoai/replicate/s3"
-	_ "github.com/hanzoai/replicate/sftp"
-	_ "github.com/hanzoai/replicate/webdav"
+	_ "hanzo.ai/replicate/file"
+	_ "hanzo.ai/replicate/nats"
+	_ "hanzo.ai/replicate/s3"
+	_ "hanzo.ai/replicate/sftp"
+	_ "hanzo.ai/replicate/webdav"
 )
 
 func main() {}

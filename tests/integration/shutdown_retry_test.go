@@ -22,7 +22,7 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 // TestShutdownSyncRetry_429Errors tests that Replicate retries syncing LTX files

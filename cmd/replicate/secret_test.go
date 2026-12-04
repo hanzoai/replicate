@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	main "github.com/hanzoai/replicate/cmd/replicate"
+	main "hanzo.ai/replicate/cmd/replicate"
 )
 
 // stand answers as IAM and as KMS, and points the process's identity at a token

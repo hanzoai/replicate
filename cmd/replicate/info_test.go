@@ -7,9 +7,9 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/hanzoai/replicate"
-	main "github.com/hanzoai/replicate/cmd/replicate"
-	"github.com/hanzoai/replicate/internal/testingutil"
+	"hanzo.ai/replicate"
+	main "hanzo.ai/replicate/cmd/replicate"
+	"hanzo.ai/replicate/internal/testingutil"
 )
 
 var testSocketCounter uint64

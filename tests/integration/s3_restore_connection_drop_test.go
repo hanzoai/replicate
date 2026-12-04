@@ -16,7 +16,7 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 // TestRestore_S3ConnectionDrop verifies restore can recover from dropped S3-compatible connections.

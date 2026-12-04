@@ -7,7 +7,7 @@ import (
 
 	"github.com/hanzoai/ltx"
 
-	"github.com/hanzoai/replicate"
+	"hanzo.ai/replicate"
 )
 
 var _ replicate.ReplicaClient = (*ReplicaClient)(nil)

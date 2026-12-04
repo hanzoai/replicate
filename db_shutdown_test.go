@@ -12,9 +12,9 @@ import (
 
 	"github.com/hanzoai/ltx"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/internal/testingutil"
-	"github.com/hanzoai/replicate/mock"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/internal/testingutil"
+	"hanzo.ai/replicate/mock"
 )
 
 func TestDB_Close_SyncRetry(t *testing.T) {

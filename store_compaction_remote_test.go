@@ -14,8 +14,8 @@ import (
 
 	"github.com/hanzoai/ltx"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/internal/testingutil"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/internal/testingutil"
 )
 
 // TestStore_CompactDB_RemotePartialRead ensures that compactions do not rely on

@@ -15,7 +15,7 @@ import (
 
 	"github.com/hanzoai/ltx"
 
-	"github.com/hanzoai/replicate/webdav"
+	"hanzo.ai/replicate/webdav"
 )
 
 func TestReplicaClient_Type(t *testing.T) {

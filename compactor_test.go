@@ -10,8 +10,8 @@ import (
 
 	"github.com/hanzoai/ltx"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
 )
 
 func TestCompactor_Compact(t *testing.T) {

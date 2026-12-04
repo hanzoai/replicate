@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/hanzoai/replicate"
-	"github.com/hanzoai/replicate/file"
+	"hanzo.ai/replicate"
+	"hanzo.ai/replicate/file"
 )
 
 func TestVFSFile_Compact(t *testing.T) {

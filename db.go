@@ -19,10 +19,10 @@ import (
 	"time"
 
 	"github.com/hanzoai/ltx"
-	"github.com/hanzoai/sqlite"
+	"hanzo.ai/sqlite"
 	metric "github.com/luxfi/metric"
 
-	"github.com/hanzoai/replicate/internal"
+	"hanzo.ai/replicate/internal"
 )
 
 // Default DB settings.

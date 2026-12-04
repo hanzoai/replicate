@@ -11,7 +11,7 @@ import (
 	"testing"
 	"time"
 
-	_ "github.com/hanzoai/sqlite"
+	_ "hanzo.ai/sqlite"
 )
 
 // TestSelfHostedS3Soak runs a soak test against a local self-hosted S3 server using Docker.
