@@ -34,7 +34,7 @@ swap in ZAP-HTTP transport, wire a `luxfi/zap/clienthttp` client:
 ```go
 import (
     "github.com/hanzoai/replicate/s3"
-    "github.com/luxfi/zap/clienthttp"
+    "lux.network/zap/clienthttp"
 )
 
 zc, stop, err := clienthttp.NewClient("hanzo-s3",

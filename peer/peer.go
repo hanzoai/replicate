@@ -38,7 +38,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/ltx"
-	"github.com/luxfi/zap"
+	"lux.network/zap"
 
 	"hanzo.ai/replicate"
 )

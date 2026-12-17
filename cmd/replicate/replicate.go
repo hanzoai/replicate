@@ -13,7 +13,7 @@ import (
 	"os/exec"
 	"strings"
 
-	metric "github.com/luxfi/metric"
+	metric "lux.network/metric"
 	"github.com/mattn/go-shellwords"
 
 	"hanzo.ai/replicate"

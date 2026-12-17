@@ -9,8 +9,8 @@ import (
 	"time"
 
 	"github.com/hanzoai/ltx"
-	"github.com/luxfi/age"
-	metric "github.com/luxfi/metric"
+	"lux.network/age"
+	metric "lux.network/metric"
 
 	"hanzo.ai/replicate/internal"
 )

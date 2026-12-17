@@ -17,9 +17,6 @@ require (
 	github.com/hanzoai/lz4/v4 v4.1.22
 	github.com/hashicorp/golang-lru/v2 v2.0.7
 	github.com/lmittmann/tint v1.1.3
-	github.com/luxfi/age v1.6.0 // fail-closed encryption; forced up from v1.4.0 (its tag was re-published upstream, so main's go.sum hash no longer verifies) to the blessed v1.6.0 — encrypt/decrypt/restore round-trip verified by the e2e test
-	github.com/luxfi/metric v1.8.1
-	github.com/luxfi/zap v1.2.6
 	github.com/mark3labs/mcp-go v0.32.0
 	github.com/markusmobius/go-dateparser v1.2.4
 	github.com/mattn/go-isatty v0.0.22
@@ -37,6 +34,9 @@ require (
 	gopkg.in/yaml.v2 v2.4.0
 	hanzo.ai/csqlite v0.1.4
 	hanzo.ai/sqlite v0.5.12
+	lux.network/age v1.6.1
+	lux.network/metric v1.11.5
+	lux.network/zap v1.2.13
 )
 
 require (
@@ -69,11 +69,8 @@ require (
 	github.com/klauspost/compress v1.18.6 // indirect
 	github.com/klauspost/cpuid/v2 v2.3.0 // indirect
 	github.com/kr/fs v0.1.0 // indirect
-	github.com/luxfi/accel v1.2.4 // indirect
-	github.com/luxfi/crypto v1.20.2 // indirect
-	github.com/luxfi/mdns v0.1.1 // indirect
 	github.com/magefile/mage v1.14.0 // indirect
-	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
 	github.com/nats-io/nkeys v0.4.11 // indirect
 	github.com/nats-io/nuid v1.0.1 // indirect
@@ -91,6 +88,9 @@ require (
 	google.golang.org/protobuf v1.36.11 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	hanzo.ai/sqlcipher v0.1.2 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/crypto v1.20.17 // indirect
+	lux.network/mdns v0.2.2 // indirect
 	modernc.org/libc v1.72.3 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.11.0 // indirect

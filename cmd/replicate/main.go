@@ -21,7 +21,7 @@ import (
 	"github.com/hanzoai/go-sdk/v8/secret"
 	"github.com/hanzoai/ltx"
 	_ "hanzo.ai/sqlite"
-	"github.com/luxfi/age"
+	"lux.network/age"
 	_ "golang.org/x/crypto/x509roots/fallback"
 	"gopkg.in/yaml.v2"
 

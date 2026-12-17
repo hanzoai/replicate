@@ -15,7 +15,7 @@ import (
 	"time"
 
 	"github.com/hanzoai/ltx"
-	"github.com/luxfi/age"
+	"lux.network/age"
 
 	"hanzo.ai/replicate/internal"
 )

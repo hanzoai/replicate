@@ -7,7 +7,7 @@ import (
 	"testing"
 
 	"github.com/hanzoai/ltx"
-	"github.com/luxfi/age"
+	"lux.network/age"
 
 	"hanzo.ai/replicate"
 	"hanzo.ai/replicate/mock"

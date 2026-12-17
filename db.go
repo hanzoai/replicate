@@ -20,7 +20,7 @@ import (
 
 	"github.com/hanzoai/ltx"
 	"hanzo.ai/sqlite"
-	metric "github.com/luxfi/metric"
+	metric "lux.network/metric"
 
 	"hanzo.ai/replicate/internal"
 )

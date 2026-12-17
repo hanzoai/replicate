@@ -6,7 +6,7 @@ import (
 	"syscall"
 
 	"github.com/hanzoai/lz4/v4"
-	metric "github.com/luxfi/metric"
+	metric "lux.network/metric"
 )
 
 // ReadCloser wraps a reader to also attach a separate closer.

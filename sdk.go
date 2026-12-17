@@ -12,7 +12,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/age"
+	"lux.network/age"
 )
 
 // AutoReplicate is the one-line SDK entry point for any Go app.
