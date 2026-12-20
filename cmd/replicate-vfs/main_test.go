@@ -23,9 +23,9 @@ import (
 	// The engine, not the hanzoai/sqlite facade: isBusyError matches concrete
 	// SQLITE_BUSY/LOCKED codes, which the facade does not re-export.
 	// Package name is csqlite, so the alias keeps the call sites reading sqlite3.X.
-	sqlite3 "hanzo.ai/csqlite"
 	"github.com/psanford/sqlite3vfs"
 	"github.com/stretchr/testify/require"
+	sqlite3 "hanzo.ai/csqlite"
 
 	"github.com/hanzoai/ltx"
 

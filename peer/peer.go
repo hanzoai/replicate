@@ -50,10 +50,10 @@ import (
 // hands the (req, resp) pairs to whatever Dispatcher implementation the
 // caller injects.
 const (
-	OpWALFrame      uint16 = 0xA020
-	OpWALFrameAck   uint16 = 0xA021
-	OpSnapshotReq   uint16 = 0xA022
-	OpSnapshotResp  uint16 = 0xA023
+	OpWALFrame     uint16 = 0xA020
+	OpWALFrameAck  uint16 = 0xA021
+	OpSnapshotReq  uint16 = 0xA022
+	OpSnapshotResp uint16 = 0xA023
 )
 
 // Error codes carried in the first byte of every response payload.
@@ -417,11 +417,11 @@ func (e *AckError) Error() string {
 // OpSnapshotReq against a Dispatcher; on receive it forwards into the
 // caller's FrameSink. Construct one Server per pod and Register once.
 type Server struct {
-	sink    FrameSink
-	logger  *slog.Logger
+	sink   FrameSink
+	logger *slog.Logger
 
-	mu      sync.RWMutex
-	closed  bool
+	mu     sync.RWMutex
+	closed bool
 }
 
 // NewServer constructs the standby-side receiver. sink is the local
@@ -572,10 +572,10 @@ func MarketIDFromBytes(b []byte) MarketID {
 // ---------------------------------------------------------------------
 
 const (
-	walFrameHeaderLen   = 8 + 4 + 4 // market_id + txid + frame_len
-	ackLen              = 1 + 8 + 4 // code + market_id + txid_acked
-	snapshotReqLen      = 8 + 8     // market_id + from_txid
-	snapshotRespHdrLen  = 1 + 8 + 8 // code + market_id + txid
+	walFrameHeaderLen  = 8 + 4 + 4 // market_id + txid + frame_len
+	ackLen             = 1 + 8 + 4 // code + market_id + txid_acked
+	snapshotReqLen     = 8 + 8     // market_id + from_txid
+	snapshotRespHdrLen = 1 + 8 + 8 // code + market_id + txid
 )
 
 // encodeWALFrameReq builds the OpWALFrame ZAP message body.

@@ -320,8 +320,6 @@ func NewB2ReplicaClient(tb testing.TB) *s3.ReplicaClient {
 	return c
 }
 
-
-
 // NewSFTPReplicaClient returns a new client for integration testing.
 func NewSFTPReplicaClient(tb testing.TB) *sftp.ReplicaClient {
 	tb.Helper()
@@ -359,7 +357,6 @@ func NewNATSReplicaClient(tb testing.TB) *nats.ReplicaClient {
 	c.Password = *natsPassword
 	return c
 }
-
 
 // MustDeleteAll deletes all objects under the client's path.
 func MustDeleteAll(tb testing.TB, c replicate.ReplicaClient) {

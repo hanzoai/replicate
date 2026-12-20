@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
-	_ "hanzo.ai/sqlite"
 	"github.com/psanford/sqlite3vfs"
 	"github.com/stretchr/testify/require"
+	_ "hanzo.ai/sqlite"
 
 	"hanzo.ai/replicate"
 	"hanzo.ai/replicate/file"
